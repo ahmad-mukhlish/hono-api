@@ -8,6 +8,11 @@
     "db:migrate": "pnpm prisma migrate dev",
     "db:generate": "pnpm prisma generate"
   },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "better-sqlite3"
+    ]
+  },
   "dependencies": {
     "@hono/node-server": "^1.19.9",
     "@hono/zod-validator": "^0.7.6",

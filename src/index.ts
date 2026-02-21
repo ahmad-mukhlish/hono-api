@@ -1,8 +1,8 @@
 import { serve } from "@hono/node-server";
 import { Hono } from "hono";
-import { productsRouter } from "./modules/products/router.js";
+import { todosRouter } from "./modules/todos/router.js";
 
-const app = new Hono().route("/products", productsRouter);
+const app = new Hono().route("/todos", todosRouter);
 
 serve(
   {
